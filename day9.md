@@ -14,3 +14,5 @@
 ![14](https://user-images.githubusercontent.com/53142039/208078914-54ad1032-8010-486e-9633-2cd63faae4a8.png)
 ![15](https://user-images.githubusercontent.com/53142039/208078918-3629a1ef-9419-4e02-a5ef-d020a3b4aaa1.png)
 ![GIT](https://user-images.githubusercontent.com/53142039/208080582-b8b1ef7b-f810-4ddc-b39e-696a7da839e6.png)
+![note1](https://user-images.githubusercontent.com/53142039/208082285-c2c496b1-7c4c-45e8-8f44-3256ecbad0a3.png)
+![note2](https://user-images.githubusercontent.com/53142039/208082287-1bbf5558-e934-4a67-bc6e-bf231f4829bd.png)
